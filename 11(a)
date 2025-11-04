@@ -1,0 +1,11 @@
+import tkinter as tk
+from tkinter import font
+
+root = tk.Tk()
+root.title("Label Font Style Example")
+root.geometry("400x200")
+
+label = tk.Label(root, text="Welcome to Tkinter!", font=("Helvetica", 16, "bold"))
+label.pack(pady=50)
+
+root.mainloop()
